@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#" onclick="showSection('portfolio')">Portfolio</a>
+      <a href="#" onclick="showSection('productCatalog')">Product Catalog</a>
+      <a href="#" onclick="showSection('todoApp')">To-Do List</a>
+    </nav>
+  </header>
+
+  <!-- Portfolio Section -->
+  <section class="content-section active" id="portfolio">
+    <h2>About Me</h2>
+    <p>Hi, my name is Abhishek</p>
+    <p>I’m an MCA student with a deep passion for web development and Python programming. I love transforming ideas into functional and user-friendly digital solutions through clean, efficient, and well-structured code.</p>
+    <p>With strong skills in Python, HTML, CSS, and JavaScript, I specialize in building responsive web applications and automation tools. My experience spans across projects like weather apps, utility tools, and interactive web interfaces, showcasing my ability to take a project from concept to completion.</p>
+    <p>I’m well-versed with modern technologies, including JavaScript ES6+, DOM manipulation, and browser APIs, and I use tools like VS Code, Git, and GitHub to maintain seamless development and collaboration.</p>
+    <p>Driven by curiosity and a desire to grow, I continuously learn new technologies and frameworks to expand my expertise. With strong problem-solving, teamwork, and communication skills, I aim to create impactful software that blends functionality with great design.</p>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section class="content-section" id="productCatalog">
+    <h2>Product Catalog</h2>
+
+    <div class="sort-filter">
+      <label>Sort By:</label>
+      <select id="sortSelect" onchange="sortProducts()">
+        <option value="default">Default</option>
+        <option value="priceLowHigh">Price: Low to High</option>
+        <option value="priceHighLow">Price: High to Low</option>
+        <option value="ratingHighLow">Rating: High to Low</option>
+        <option value="ratingLowHigh">Rating: Low to High</option>
+      </select>
+    </div>
+
+    <div id="productGrid"></div>
+  </section>
+
+  <!-- To-Do App Section -->
+  <section class="content-section" id="todoApp">
+    <h2>To-Do List</h2>
+    <div>
+      <input type="text" id="taskInput" placeholder="Enter task">
+      <button onclick="addTask()">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+    <p><small>Your tasks are saved in your browser (Local Storage).</small></p>
+  </section>
+
+  <footer>
+    <p>© 2025 My Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
